@@ -25,14 +25,12 @@ a market-data API key or a CPF login.
 
 ## Main Resources
 
-- [Article (PDF)](https://tpq.io/cpf/assets/anatomy.pdf)
-- [CPF Special Topics](https://tpq.io/cpf/specials.html)
 - [Exercises](EXERCISES.md) and [solutions](SOLUTIONS.md)
 - [Python package](code/returnlab/) and [data conventions](data/README.md)
 
-The article and CPF Launchpad require member access. This companion runs
-independently. The research follows the article's version 1.0; the article's
-source, publication archive and release tag are maintained separately.
+This companion runs independently. The research follows the article's
+version 1.0; its source, publication archive and release tag are maintained
+separately.
 
 ## Notebooks
 
@@ -40,6 +38,8 @@ Open a notebook locally or use its Colab badge. In Colab, select a CPU runtime
 and run the cells in order. The first cell clones this repository and installs
 its package into the running Python environment before scientific imports.
 No Drive mount or manual file upload is required.
+If installation changes an already loaded scientific library, the setup cell
+asks you to restart the runtime and run all cells again.
 
 | Part | Notebook | Google Colab |
 | --- | --- | --- |
@@ -132,6 +132,14 @@ rather than assuming every printed final digit is portable.
 optimiser starts and output checksums in `outputs/`. Changing the data requires
 a new snapshot and matching provenance; a checksum mismatch fails explicitly.
 Current-vintage adjusted history is not point-in-time vendor history.
+
+## Validation
+
+Validation on Python 3.12 passed all 40 tests, executed the exercise solutions
+and ran all five notebooks both locally and through their Colab setup branch
+from a fresh public GitHub clone. Each notebook produced inline SVG figures.
+The Colab branch check ran in an external local environment; a hosted Google
+Colab session was not part of this validation.
 
 ## Disclaimer
 
