@@ -1,0 +1,29 @@
+{
+  "source_institution": "EOD Historical Data (EODHD)",
+  "source_urls": [
+    "https://eodhd.com/api/eod/JPM.US",
+    "https://eodhd.com/help/methodology"
+  ],
+  "retrieval_date": "2026-11-28T08:49:56.714429+00:00",
+  "redistribution_note": "Licensed local input; not redistributed",
+  "transformation_summary": "Native daily bars; no filling",
+  "schema": {
+    "Date": "provider date label",
+    "fields": [
+      "open",
+      "high",
+      "low",
+      "close",
+      "adjusted_close",
+      "volume"
+    ]
+  },
+  "intended_usage": "An Anatomy of the Financial Return",
+  "sha256": "ba7d0b7fa416981d92cb0886698e035ab18de7c4e8327f73be478cc6d681070e",
+  "rows": 6539,
+  "symbol": "JPM",
+  "exchange": "US",
+  "field": "adjusted_close",
+  "first": "2000-01-03",
+  "last": "2025-12-31"
+}

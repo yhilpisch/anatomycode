@@ -1,0 +1,29 @@
+{
+  "source_institution": "EOD Historical Data (EODHD)",
+  "source_urls": [
+    "https://eodhd.com/api/eod/TLT.US",
+    "https://eodhd.com/help/methodology"
+  ],
+  "retrieval_date": "2026-11-28T08:49:56.714429+00:00",
+  "redistribution_note": "Licensed local input; not redistributed",
+  "transformation_summary": "Native daily bars; no filling",
+  "schema": {
+    "Date": "provider date label",
+    "fields": [
+      "open",
+      "high",
+      "low",
+      "close",
+      "adjusted_close",
+      "volume"
+    ]
+  },
+  "intended_usage": "An Anatomy of the Financial Return",
+  "sha256": "edada39b559d44f94d5be57d4d58d9031eff537f15fd7083e3740bab6f036afe",
+  "rows": 5897,
+  "symbol": "TLT",
+  "exchange": "US",
+  "field": "adjusted_close",
+  "first": "2002-07-26",
+  "last": "2025-12-31"
+}

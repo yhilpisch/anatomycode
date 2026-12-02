@@ -1,0 +1,22 @@
+Copyright (c) Dr. Yves J. Hilpisch / The Python Quants GmbH.
+
+Personal, non-commercial use only.
+
+You may clone and run this code for your own learning and experimentation and
+adapt examples for private study or internal prototypes that are not shared
+outside your organisation.
+
+You may not use the code or direct derivatives in commercial products or
+services, paid consulting, commercial training, or publicly distributed course
+or workshop material. Republishing substantial portions in books, articles,
+blogs or other media requires prior written permission from The Python Quants
+GmbH. For permission, contact https://tpq.io or https://hilpisch.com.
+
+The material is educational and is provided without any warranty or guarantee,
+express or implied. It is not investment advice. The authors and The Python
+Quants GmbH accept no responsibility for direct or indirect damages or losses
+arising from its use. Users are responsible for their own decisions.
+
+Market data retain the provider's applicable rights and terms. The owner's
+confirmed permission to supply the frozen companion inputs is not a general
+licence for others to redistribute vendor data.

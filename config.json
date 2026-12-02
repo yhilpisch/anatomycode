@@ -1,0 +1,158 @@
+{
+  "data_path": "data/snapshots/eodhd_2026-11-28/prices.csv",
+  "source_url": "https://eodhd.com/financial-apis/api-for-historical-data-and-volumes",
+  "date_column": "Date",
+  "benchmark": "SPY",
+  "assets": [
+    "SPY",
+    "EFA",
+    "AAPL",
+    "NVDA",
+    "JPM",
+    "GLD",
+    "TLT",
+    "EURUSD",
+    "BTC-USD"
+  ],
+  "start": "2000-01-03",
+  "end": "2025-12-31",
+  "holdout_start": "2021-01-01",
+  "annualisation": 252,
+  "seed": 42,
+  "acf_lags": 20,
+  "rolling_windows": [
+    20,
+    60
+  ],
+  "ewma_lambda": 0.94,
+  "bootstrap_repetitions": 1000,
+  "bootstrap_blocks": [
+    5,
+    20,
+    60
+  ],
+  "stress_windows": {
+    "2020 shock": [
+      "2020-02-01",
+      "2020-04-30"
+    ],
+    "2022 tightening": [
+      "2022-01-01",
+      "2022-12-31"
+    ]
+  },
+  "series_notes": {
+    "SPY": "US-listed adjusted close, USD; includes split/dividend adjustment",
+    "EFA": "Developed ex-US equity ETF; USD adjusted close",
+    "AAPL": "US-listed adjusted close, USD; includes split/dividend adjustment",
+    "NVDA": "US-listed adjusted close, USD; includes split/dividend adjustment",
+    "JPM": "US-listed adjusted close, USD; includes split/dividend adjustment",
+    "GLD": "US-listed adjusted close, USD; includes split/dividend adjustment",
+    "TLT": "US-listed adjusted close, USD; includes split/dividend adjustment",
+    "EURUSD": "USD per EUR spot EOD close; excludes carry and funding",
+    "BTC-USD": "USD crypto EOD close; native calendar retained; sampled to equity dates for comparisons"
+  },
+  "timing_note": "Provider EOD date labels; US regular-session equity/ETF closes. Exact FX/crypto cutoffs unverified; joint observations are descriptive, not synchronous executable quotes.",
+  "adjustment_note": "EODHD adjusted_close adjusts splits and dividends; raw close retained separately. Equity/ETF ratios are vendor total-return proxies, before investor taxes, trading and funding costs. No dividends are added twice.",
+  "common_start": "2016-01-04",
+  "instruments": {
+    "SPY": {
+      "symbol": "SPY",
+      "exchange": "US",
+      "field": "adjusted_close"
+    },
+    "EFA": {
+      "symbol": "EFA",
+      "exchange": "US",
+      "field": "adjusted_close"
+    },
+    "AAPL": {
+      "symbol": "AAPL",
+      "exchange": "US",
+      "field": "adjusted_close"
+    },
+    "NVDA": {
+      "symbol": "NVDA",
+      "exchange": "US",
+      "field": "adjusted_close"
+    },
+    "JPM": {
+      "symbol": "JPM",
+      "exchange": "US",
+      "field": "adjusted_close"
+    },
+    "GLD": {
+      "symbol": "GLD",
+      "exchange": "US",
+      "field": "adjusted_close"
+    },
+    "TLT": {
+      "symbol": "TLT",
+      "exchange": "US",
+      "field": "adjusted_close"
+    },
+    "EURUSD": {
+      "symbol": "EURUSD",
+      "exchange": "FOREX",
+      "field": "close"
+    },
+    "BTC-USD": {
+      "symbol": "BTC-USD",
+      "exchange": "CC",
+      "field": "close"
+    }
+  },
+  "comparison_asset": "TLT",
+  "research": {
+    "long_lags": 250,
+    "powers": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "horizons": [
+      1,
+      5,
+      21,
+      63,
+      252
+    ],
+    "passage_horizon": 252,
+    "passage_threshold": 0.05,
+    "portfolio_assets": [
+      "SPY",
+      "TLT",
+      "GLD"
+    ],
+    "trading_cost_bps": [
+      0,
+      5,
+      20
+    ],
+    "mixture_sigmas": [
+      0.005,
+      0.02
+    ],
+    "mixture_observations": 50000,
+    "crra_gammas": [
+      0,
+      1,
+      2,
+      5
+    ],
+    "confidence_levels": [
+      0.95,
+      0.99
+    ],
+    "log_passage_threshold": 0.05,
+    "ordering_observations": 252,
+    "gjr_initial_multipliers": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "gjr_recent_years": 5,
+    "gjr_boundary_tolerance": 1e-08
+  },
+  "expected_figures": 50
+}

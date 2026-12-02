@@ -1,0 +1,30 @@
+{
+  "article_release": "v1.0",
+  "source_commit": "bfdaab24fe17e0329bebb50bc47e1eb8a54697b5",
+  "source_files": {
+    "code/figures/generate_figures.py": "6f6961acd4967ce275925acff4384d526e803cda2406f21bd4ad23118582d5b2",
+    "code/returnlab/teaching.py": "b5615bc2bf57624b57e111774441a078de53b1271ff27c69328564d1ee5effda",
+    "code/returnlab/config.py": "1d3f01e6b8211dfc99f1b8923abcaf46fa19b37f20c296ba5f1bfa75be86b453",
+    "code/returnlab/fetch_eodhd.py": "618e523ac5814fa5013077db832a6694ae5c23ee24286b2e28e6b6c9458854a0",
+    "code/returnlab/models.py": "fac93c7562c8628a1ce23f0540ef365f7e5d0addff140a5396bb3714b5808cea",
+    "code/returnlab/diagnostics.py": "a634ce45af5a46438435babfd9d1519d57c37842cd40d2157a5812dc3340fb1f",
+    "code/returnlab/__init__.py": "204893b91faf6753b3d4692072fab761769bfbd7cc4ca5783acd1e76263ef329",
+    "code/returnlab/returns.py": "3a2deddab16d0b10b42072c9bb3b2574fdd53ab5ae25e9a8a78e18194ba5557f",
+    "code/returnlab/extensions.py": "1bfcc6e7b792c056b73e95fd90985d65f757788b624118eef1a37871c75601ae",
+    "code/returnlab/build_examples.py": "5751f19e284e05d5845fb04bb7c9531b2f25683bd9aa89699346fe76c9f21d2a",
+    "code/returnlab/report_extensions.py": "6aec9f3fb47d9a25de985d3502ddd456f893f748af65b2d454fc5de0b20e08b9",
+    "code/returnlab/publication.py": "fbcf4119828b6a6e8c8552cd9f3c8ae004c009515a3ce62d603944087ef38e60",
+    "code/returnlab/solutions.py": "72d00549f7e077e591bc943bbef71ac30fc130c5cf7967b989c3d6d4d5f119ed",
+    "code/returnlab/risk.py": "ebceacaa5a43bdc99993aa9f39cd69b676ad198d00702c7a616bd20651193c11",
+    "code/returnlab/data.py": "f1a6acd6af0a13adb17fa090b662ffd80f305661fdbea29a83cecb4f99c6b5e9",
+    "code/returnlab/figures/generate.py": "1b45c1b6f517238b254543b360d242439a2c089def8a29b24f5bfed19a52308b",
+    "code/returnlab/figures/__init__.py": "db5e194690be0870821cec1b6d5a2023a4e2e5dd3ea5e7851453ec24722181c2",
+    "code/returnlab/figures/extensions.py": "4c81c4a7942c1b20d59504de94089307df95abec9eef7a13c8a4c7e4abf3b033"
+  },
+  "companion_changes": [
+    "Colab/local notebook setup and display",
+    "Verified input/output cache",
+    "Statsmodels result-format compatibility",
+    "Matplotlib converter compatibility"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source_institution": "EOD Historical Data (EODHD)",
+  "source_urls": [
+    "https://eodhd.com/api/eod/SPY.US",
+    "https://eodhd.com/help/methodology"
+  ],
+  "retrieval_date": "2026-11-28T08:49:56.714429+00:00",
+  "redistribution_note": "Licensed local input; not redistributed",
+  "transformation_summary": "Native daily bars; no filling",
+  "schema": {
+    "Date": "provider date label",
+    "fields": [
+      "open",
+      "high",
+      "low",
+      "close",
+      "adjusted_close",
+      "volume"
+    ]
+  },
+  "intended_usage": "An Anatomy of the Financial Return",
+  "sha256": "ba4f56ded9362f097bd21e62f3133dfbfce11e9f7b218e5839556ec0b05af7b8",
+  "rows": 6539,
+  "symbol": "SPY",
+  "exchange": "US",
+  "field": "adjusted_close",
+  "first": "2000-01-03",
+  "last": "2025-12-31"
+}
